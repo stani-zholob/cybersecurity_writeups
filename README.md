@@ -4,7 +4,7 @@
 
 # Security Writeups
 
-Machines and challenges completed and documented by **Stanislav Zholob** on **Hack The Box** and **Blue Team Labs Online**. These writeups cover enumeration, exploitation, traffic analysis, and privilege escalation.
+Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box** and **Blue Team Labs Online**. These writeups cover enumeration, exploitation, traffic analysis, and privilege escalation. Some writeups document partial progress, as noted below.
 
 > Only retired machines and challenges that are no longer active are included.
 
@@ -13,6 +13,7 @@ Machines and challenges completed and documented by **Stanislav Zholob** on **Ha
 | Machine / Challenge | Platform | Key skills | Writeup |
 | --- | --- | --- | --- |
 | Cap | Hack The Box | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/cap/CAP_Write_Up.pdf) |
+| TwoMillion (user flag only) | Hack The Box | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/twomillion/twomillion-writeup.pdf) |
 
 ## Browse by platform
 
