@@ -14,6 +14,7 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 | --- | --- | --- | --- |
 | Cap | Hack The Box | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/cap/CAP_Write_Up.pdf) |
 | TwoMillion (user flag only) | Hack The Box | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/twomillion/twomillion-writeup.pdf) |
+| Jerry | Hack The Box | Service enumeration · Apache Tomcat · Windows service permissions | [Read PDF](htb/jerry/Jerry_HTB_Walkthrough.pdf) |
 
 ## Browse by platform
 
