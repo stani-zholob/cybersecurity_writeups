@@ -8,26 +8,34 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 
 > This collection covers retired machines and past challenges.
 
-## Writeups
+## Browse by platform
 
-### Hack The Box
+- [Hack The Box](htb/)
+  - [Machines](htb/machines/)
+  - [Sherlocks](htb/sherlocks/)
+- [Malware Traffic Analysis](mta/)
+- [Blue Team Labs Online](btlo/) — coming soon.
+
+## Hack The Box
+
+### Machines
 
 | Machine | Key skills | Writeup |
 | --- | --- | --- |
-| Cap | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/cap/CAP_Write_Up.pdf) |
-| TwoMillion (user flag only) | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/twomillion/twomillion-writeup.pdf) |
-| Jerry | Service enumeration · Apache Tomcat · Windows service permissions | [Read PDF](htb/jerry/Jerry_HTB_Walkthrough.pdf) |
-| Bashed | Web enumeration · Exposed development files · Linux permissions · Scheduled tasks | [Read PDF](htb/bashed/Bashed%20-%20Write%20Up.pdf) |
+| Cap | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/machines/cap/CAP_Write_Up.pdf) |
+| TwoMillion (user flag only) | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/machines/twomillion/twomillion-writeup.pdf) |
+| Jerry | Service enumeration · Apache Tomcat · Windows service permissions | [Read PDF](htb/machines/jerry/Jerry_HTB_Walkthrough.pdf) |
+| Bashed | Web enumeration · Exposed development files · Linux permissions · Scheduled tasks | [Read PDF](htb/machines/bashed/Bashed%20-%20Write%20Up.pdf) |
 
-### Malware Traffic Analysis
+### Sherlocks
+
+| Investigation | Key skills | Writeup |
+| --- | --- | --- |
+| Compromised | PCAP analysis · Malware download tracing · DNS tunneling analysis | [Read PDF](htb/sherlocks/Compromised%20-%20Write-up.pdf) |
+
+## Malware Traffic Analysis
 
 | Challenge | Key skills | Writeup |
 | --- | --- | --- |
 | October 2021 ISC Forensic Challenge | PCAP analysis · Malicious email analysis · Network forensics | [Read PDF](mta/ISC%20October%202021%20Forensic%20Challenge%20-%20Report.pdf) |
 | Double Trouble | PCAP analysis · Malicious email analysis · Email and network traffic correlation | [Read PDF](mta/Double%20Trouble%20-%20Writeup.pdf) |
-
-## Browse by platform
-
-- [Hack The Box](htb/)
-- [Malware Traffic Analysis](mta/)
-- [Blue Team Labs Online](btlo/) — coming soon.
