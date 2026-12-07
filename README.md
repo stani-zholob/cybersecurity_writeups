@@ -11,8 +11,8 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 ## Browse by platform
 
 - [Hack The Box](htb/)
-  - [Machines](htb/machines/)
-  - [Sherlocks](htb/sherlocks/)
+  - [Machines](htb/machines/) — one folder per machine: [bashed](htb/machines/bashed/), [cap](htb/machines/cap/), [jerry](htb/machines/jerry/), and [twomillion](htb/machines/twomillion/).
+  - [Sherlocks](htb/sherlocks/) — investigation PDFs.
 - [Malware Traffic Analysis](mta/)
 - [Blue Team Labs Online](btlo/) — coming soon.
 
@@ -32,6 +32,7 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 | Investigation | Key skills | Writeup |
 | --- | --- | --- |
 | Compromised | PCAP analysis · Malware download tracing · DNS tunneling analysis | [Read PDF](htb/sherlocks/Compromised%20-%20Write-up.pdf) |
+| Meerkat | PCAP analysis · Security alert review · Login activity analysis | [Read PDF](htb/sherlocks/Meerkat%20-%20Write-up.pdf) |
 
 ## Malware Traffic Analysis
 
