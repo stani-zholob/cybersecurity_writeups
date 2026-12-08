@@ -31,8 +31,8 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 
 | Investigation | Key skills | Writeup |
 | --- | --- | --- |
-| Compromised | PCAP analysis · Malware download tracing · DNS tunneling analysis | [Read PDF](htb/sherlocks/Compromised%20-%20Write-up.pdf) |
-| Meerkat | PCAP analysis · Security alert review · Login activity analysis | [Read PDF](htb/sherlocks/Meerkat%20-%20Write-up.pdf) |
+| Compromised | Disguised DLL identification · SHA-256 hash lookup in VirusTotal · TLS certificate inspection · DNS tunneling detection in TXT queries | [Read PDF](htb/sherlocks/Compromised%20-%20Write-up.pdf) |
+| Meerkat | Credential stuffing detection · Bonita API authorization bypass analysis · HTTP object inspection in Wireshark · SSH key persistence identification | [Read PDF](htb/sherlocks/Meerkat%20-%20Write-up.pdf) |
 | Cuidado | HTTP artifact extraction · Bash script analysis · UPX unpacking · Entropy analysis · VirusTotal hash lookup | [Read PDF](htb/sherlocks/Cuidado%20-%20Write-up.pdf) |
 
 ## Malware Traffic Analysis
