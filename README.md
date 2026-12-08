@@ -18,15 +18,6 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 
 ## Hack The Box
 
-### Machines
-
-| Machine | Key skills | Writeup |
-| --- | --- | --- |
-| Cap | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/machines/cap/CAP_Write_Up.pdf) |
-| TwoMillion (user flag only) | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/machines/twomillion/twomillion-writeup.pdf) |
-| Jerry | Service enumeration · Apache Tomcat · Windows service permissions | [Read PDF](htb/machines/jerry/Jerry_HTB_Walkthrough.pdf) |
-| Bashed | Web enumeration · Exposed development files · Linux permissions · Scheduled tasks | [Read PDF](htb/machines/bashed/Bashed%20-%20Write%20Up.pdf) |
-
 ### Sherlocks
 
 | Investigation | Key skills | Writeup |
@@ -35,6 +26,15 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 | Meerkat | Credential stuffing detection · Bonita API authorization bypass analysis · HTTP object inspection in Wireshark · SSH key persistence identification | [Read PDF](htb/sherlocks/Meerkat%20-%20Write-up.pdf) |
 | Cuidado | HTTP artifact extraction · Bash script analysis · UPX unpacking · Entropy analysis · VirusTotal hash lookup | [Read PDF](htb/sherlocks/Cuidado%20-%20Write-up.pdf) |
 | Litter | DNS tunneling detection in Wireshark · Hex decoding in CyberChef · Command session reconstruction with Python · Identification and counting of exfiltrated PII records | [Read PDF](htb/sherlocks/Litter%20-%20Write-up.pdf) |
+
+### Machines
+
+| Machine | Key skills | Writeup |
+| --- | --- | --- |
+| Cap | Nmap · IDOR · PCAP analysis · FTP credentials · SSH · Linux capabilities | [Read PDF](htb/machines/cap/CAP_Write_Up.pdf) |
+| TwoMillion (user flag only) | Nmap · Web enumeration · Invitation API · API privilege escalation · Command injection · SSH | [Read PDF](htb/machines/twomillion/twomillion-writeup.pdf) |
+| Jerry | Service enumeration · Apache Tomcat · Windows service permissions | [Read PDF](htb/machines/jerry/Jerry_HTB_Walkthrough.pdf) |
+| Bashed | Web enumeration · Exposed development files · Linux permissions · Scheduled tasks | [Read PDF](htb/machines/bashed/Bashed%20-%20Write%20Up.pdf) |
 
 ## Malware Traffic Analysis
 
