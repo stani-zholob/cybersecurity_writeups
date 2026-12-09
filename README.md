@@ -25,6 +25,7 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 | Compromised | Disguised DLL identification · SHA-256 hash lookup in VirusTotal · TLS certificate inspection · DNS tunneling detection in TXT queries | [Read PDF](htb/sherlocks/Compromised%20-%20Write-up.pdf) |
 | Meerkat | Credential stuffing detection · Bonita API authorization bypass analysis · HTTP object inspection in Wireshark · SSH key persistence identification | [Read PDF](htb/sherlocks/Meerkat%20-%20Write-up.pdf) |
 | Cuidado | HTTP artifact extraction · Bash script analysis · UPX unpacking · Entropy analysis · VirusTotal hash lookup | [Read PDF](htb/sherlocks/Cuidado%20-%20Write-up.pdf) |
+| Takedown | DNS and SMB traffic correlation · HTTP object extraction in Wireshark · PowerShell downloader analysis · DarkGate identification in VirusTotal · C2 traffic tracing | [Read PDF](htb/sherlocks/Takedown%20-%20Write-Up.pdf) |
 | Litter | DNS tunneling detection in Wireshark · Hex decoding in CyberChef · Command session reconstruction with Python · Identification and counting of exfiltrated PII records | [Read PDF](htb/sherlocks/Litter%20-%20Write-up.pdf) |
 
 ### Machines
