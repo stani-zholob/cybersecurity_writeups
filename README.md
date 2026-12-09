@@ -27,6 +27,7 @@ Writeups by **Stanislav Zholob** for machines and challenges on **Hack The Box**
 | Cuidado | HTTP artifact extraction · Bash script analysis · UPX unpacking · Entropy analysis · VirusTotal hash lookup | [Read PDF](htb/sherlocks/Cuidado%20-%20Write-up.pdf) |
 | Takedown | DNS and SMB traffic correlation · HTTP object extraction in Wireshark · PowerShell downloader analysis · DarkGate identification in VirusTotal · C2 traffic tracing | [Read PDF](htb/sherlocks/Takedown%20-%20Write-Up.pdf) |
 | Litter | DNS tunneling detection in Wireshark · Hex decoding in CyberChef · Command session reconstruction with Python · Identification and counting of exfiltrated PII records | [Read PDF](htb/sherlocks/Litter%20-%20Write-up.pdf) |
+| Interceptor | WebDAV download tracing in Wireshark · MSI extraction and SHA-256 verification in VirusTotal · HTTP C2 session reconstruction · Base64 decoding and RC4 decryption in CyberChef | [Read PDF](htb/sherlocks/Interceptor%20-%20Write-up.pdf) |
 
 ### Machines
 
